@@ -7,4 +7,3 @@ At the end of the page is an indication in parentheses:
 (en) - English documentation page 
 
 (ru) - Russian documentation page.
-
